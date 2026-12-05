@@ -40,5 +40,6 @@ int main () {
         else if (choice == 2) {
         
         }
-    }
+    } while (choice != 'e');
+ 
 }
