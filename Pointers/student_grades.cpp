@@ -71,4 +71,4 @@ void applyBonus(int* arr, int n, int bonus) {
 		applyBonus(arr, n, bonus);
 		for (int i = 0; i < n; i++) 
 		cout << "after bonus:" << arr[i] << endl;
-	
+	}
